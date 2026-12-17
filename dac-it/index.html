@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>ELAP 3D-Шкаф: ШСД ИТ DAC-IT (1000х600х300)</title>
+<title>DCS 3D-Шкаф: ШСД ИТ DAC-IT (1000х600х300)</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Segoe UI',Arial,sans-serif;background:#0e1522;color:#e8eef7;overflow:hidden;height:100vh;display:flex;flex-direction:column}
@@ -63,7 +63,7 @@
 </head>
 <body>
 <header>
-  <span class="brand">ТОО «ЭЛАП» 3D</span>
+  <span class="brand">DCS 3D</span>
   <span class="cab-title">ШСД ИТ DAC-IT (1000х600х300)</span>
   <span class="dims">600 х 1020 х 308 мм</span>
   <div class="toolbar">
@@ -671,7 +671,7 @@ if (isIOS) {
 }
 window.openAR = () => { window.location.href = 'ar.html'; };
 window.showQR = () => {
-  const url = "https://daniyarsatybaldy90-glitch.github.io/elap-3d/dac-it/" || window.location.href;
+  const url = "https://daniyarsatybaldy90-glitch.github.io/dcs-3d/dac-it/" || window.location.href;
   document.getElementById('qrUrl').textContent = url;
   const imgUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=6&data=' + encodeURIComponent(url);
   document.getElementById('qrImg').innerHTML = `<img src="${imgUrl}" width="220" height="220" alt="QR">`;
