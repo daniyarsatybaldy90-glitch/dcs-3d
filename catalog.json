@@ -1,10 +1,10 @@
 {
   "dac-ec": {
-    "title": "ШСД ЭЦ DAC-EC (1000х600х300)",
+    "title": "Шкаф DAC-EC",
     "size_mm": "600x1020x308",
     "items_count": 85,
     "url": "https://daniyarsatybaldy90-glitch.github.io/elap-3d/dac-ec/",
-    "updated": "17.12.2026 12:41"
+    "updated": "17.12.2026 15:03"
   },
   "1-ad01-srv1": {
     "title": "Серверный шкаф 1-AD01+SRV1 (42U)",
